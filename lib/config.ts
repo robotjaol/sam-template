@@ -1,22 +1,8 @@
 // Configuration for production mode
 export const CONFIG = {
-  // Set to true for hardcoded authentication (testing)
-  // Set to false for real Supabase authentication
+  // Authentication is always delegated to Supabase. Do not add client-side
+  // test passwords here: browser bundles are public by design.
   USE_HARDCODED_AUTH: false,
-  
-  // Hardcoded test credentials (disabled in production)
-  TEST_ACCOUNTS: {
-    admin: {
-      email: 'admin@test.com',
-      password: 'admin123',
-      role: 'admin' as const
-    },
-    student: {
-      email: 'student@test.com',
-      password: 'student123',
-      role: 'student' as const
-    }
-  }
 }
 
 // Environment check
